@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Kartik 👋
 
-<!--
-**kartikbuilds806/kartikbuilds806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer | Building real-world projects
 
-Here are some ideas to get you started:
+🚀 I build web projects using HTML, CSS, and JavaScript  
+📂 This GitHub is my portfolio of work  
+🌱 Currently improving my frontend skills  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML  
+- CSS  
+- JavaScript  
+
+## Projects
+- Personal Budget Tracker
+
+## Connect with me
+📧 Email: kartikbuilds806@gmail.com  
+📺 YouTube: https://youtube.com/@kartikbuilds
